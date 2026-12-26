@@ -47,7 +47,7 @@ anvil --order fees                  # terminal 1
 | `src/attackers` | contrats attaquants du laboratoire |
 | `test` | exploits, non-régression, fuzzing, invariants |
 | `script` | déploiement local |
-| `audit` | sorties Slither et résultats des tests |
+| `audit` | rapport d'audit, sorties Slither et résultats des tests |
 
 Un test `test_Exploit_*` réussi signifie que la faille est reproduite ; un test `test_Fixed_*` réussi signifie qu'elle est bloquée.
 
