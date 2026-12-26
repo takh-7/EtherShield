@@ -3,9 +3,9 @@
 > Usage pédagogique uniquement, sur réseau local (Anvil). Ne jamais déployer les contrats `vulnerable/` sur un réseau public.
 
 ## Équipe
-- Nom Prénom 1
-- Nom Prénom 2
-- Nom Prénom 3
+- Hamza Ben Tkhayat
+- Jassem Sghaier
+- Meissa Tatti
 
 ## Prérequis
 Foundry (forge, anvil, cast), Python 3 et `pip install slither-analyzer`.
