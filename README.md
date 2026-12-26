@@ -33,11 +33,15 @@ forge script script/Deploy.s.sol --rpc-url http://127.0.0.1:8545 --broadcast \
 ```
 Le script dépose 3 ETH fictifs dans chacun des contrats `SigVault` et `Puzzle` (vulnérables et corrigés) : ils ne peuvent recevoir de l'ETH qu'à la construction.
 
-## Démonstration front-running en direct
+## Démonstrations en direct sur Anvil
 ```bash
 anvil --order fees                  # terminal 1
-./demo_live.sh                      # terminal 2
+./demo_live.sh Reentrancy           # terminal 2 : attaque du contrat vulnérable, puis du contrat corrigé
+./demo_live.sh                      # sans nom : front-running
+./demo_live.sh All                  # les six à la suite
 ```
+Noms possibles : `Reentrancy`, `AccessControl`, `TxOrigin`, `SignatureReplay`, `FrontRunning`, `DoS`.
+Chaque démonstration déploie ses propres contrats et s'arrête si le résultat n'est pas celui attendu. `FrontRunning` montre seulement l'attaque ; la version corrigée se teste avec `./demo.sh FrontRunning`.
 
 ## Structure
 | Dossier | Contenu |
