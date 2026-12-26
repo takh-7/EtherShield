@@ -1,0 +1,4 @@
+Puzzle: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Alice sent first (tip 1 gwei), Mallory second (tip 5 gwei). Mining one block...
+Alice:   status=false index=1
+Mallory: status=true index=0

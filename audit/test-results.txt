@@ -1,0 +1,45 @@
+Ran 6 tests for test/Exploits.t.sol:ExploitTest
+[PASS] test_Exploit_AccessControl() (gas: 361649)
+[PASS] test_Exploit_DoS() (gas: 629634)
+[PASS] test_Exploit_FrontRunning() (gas: 478712)
+[PASS] test_Exploit_Reentrancy() (gas: 867268)
+[PASS] test_Exploit_SignatureReplay() (gas: 837897)
+[PASS] test_Exploit_TxOrigin() (gas: 647427)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 3.79ms (10.11ms CPU time)
+
+Ran 11 tests for test/Remediation.t.sol:RemediationTest
+[PASS] testFuzz_Config_StrangerRejected(address,uint256) (runs: 512, μ: 1017541, ~: 1017489)
+[PASS] testFuzz_Vault_RoundTrip(uint96) (runs: 512, μ: 524499, ~: 524499)
+[PASS] test_Fixed_AccessControl() (gas: 1090506)
+[PASS] test_Fixed_DoS() (gas: 844396)
+[PASS] test_Fixed_FrontRunning() (gas: 922419)
+[PASS] test_Fixed_Reentrancy() (gas: 919472)
+[PASS] test_Fixed_SameBlockReveal() (gas: 922920)
+[PASS] test_Fixed_SignatureCrossContract() (gas: 2532121)
+[PASS] test_Fixed_SignatureExpired() (gas: 1276610)
+[PASS] test_Fixed_SignatureReplay() (gas: 1352436)
+[PASS] test_Fixed_TxOrigin() (gas: 807292)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 41.58ms (87.63ms CPU time)
+
+Ran 1 test for test/Invariants.t.sol:InvariantTest
+[PASS]
+InvariantTest invariants:
+[PASS] invariant_AuctionSolvent
+[PASS] invariant_VaultSolvent
+ InvariantTest invariants (runs: 128, calls: 8192, reverts: 2038)
+
+╭----------+----------+-------+---------+----------╮
+| Contract | Selector | Calls | Reverts | Discards |
++==================================================+
+| Handler  | bid      | 1939  | 0       | 0        |
+|----------+----------+-------+---------+----------|
+| Handler  | deposit  | 2139  | 0       | 0        |
+|----------+----------+-------+---------+----------|
+| Handler  | refund   | 2034  | 996     | 0        |
+|----------+----------+-------+---------+----------|
+| Handler  | withdraw | 2080  | 1042    | 0        |
+╰----------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 1.14s (1.13s CPU time)
+
+Ran 3 test suites in 1.14s (1.18s CPU time): 18 tests passed, 0 failed, 0 skipped (18 total tests)
